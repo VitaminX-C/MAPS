@@ -28,7 +28,7 @@ Our solution is an **AI-Powered Offline Compliance Scanner** designed to automat
 
 | Layer | Technologies Used | 
 | ----- | ----- | 
-| **Frontend** | React Native (Mobile App), React.js (Web Dashboard) | 
+| **Frontend** | React Native (Mobile App), React.js (Web Dashboard), Streamlit | 
 | **Backend** | Python, FastAPI | 
 | **AI / Computer Vision** | YOLOv8 (ROI Detection), OpenCV (Image Preprocessing & Cropping), PaddleOCR | 
 | **NLP** | Regex, spaCy (Entity extraction for Net Weight, MRP, Dates, etc.) | 
